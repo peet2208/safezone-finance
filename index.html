@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เช็กลิสต์ลดหย่อนภาษี 2569 (1 หน้าจบ) — Safe Zone การเงิน</title>
+  <meta name="description" content="แจกฟรี เช็กลิสต์ลดหย่อนภาษีปี 2569 ฉบับมนุษย์เงินเดือน อ่านเข้าใจง่าย ติ๊กเช็กสิทธิ์ได้เลยและเซฟเก็บไว้ใช้ยื่นภาษีได้ทันที โดยเพจ Safe Zone การเงิน">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <!-- Private Owner Analytics Panel (open with ?stats=1 or 5-tap footer) -->
+    <section id="owner-stats-panel" class="stats-panel" aria-label="สถิติผู้เข้าชมสำหรับเจ้าของเพจ">
+      <div class="stats-head">
+        <div class="stats-title">📊 สถิติยอดสแกน &amp; กดปุ่มจริง (สำหรับเจ้าของเพจ)</div>
+        <button id="refresh-stats-btn" class="stats-refresh" type="button">รีเฟรช</button>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-cell">
+          <span id="stat-car-scans" class="stat-num">-</span>
+          <span class="stat-label">สแกน QR บนรถ</span>
+        </div>
+        <div class="stat-cell">
+          <span id="stat-total-scans" class="stat-num">-</span>
+          <span class="stat-label">เข้าเว็บทั้งหมด</span>
+        </div>
+        <div class="stat-cell">
+          <span id="stat-saves" class="stat-num">-</span>
+          <span class="stat-label">กดเซฟไฟล์</span>
+        </div>
+        <div class="stat-cell">
+          <span id="stat-fb-follow" class="stat-num">-</span>
+          <span class="stat-label">กดไปหน้าเพจ</span>
+        </div>
+        <div class="stat-cell">
+          <span id="stat-fb-chat" class="stat-num">-</span>
+          <span class="stat-label">กดทักแชท</span>
+        </div>
+      </div>
+      <div class="stats-hint">*โหมดดูสถิติ (?stats=1) จะไม่บวกยอดเข้าเว็บเพิ่มครับ</div>
+    </section>
+
+    <!-- Brand Header -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="url(#logoBg)"/>
+          <path d="M13 31C14.5 20.5 22.4 14 32 14C41.6 14 49.5 20.5 51 31C47.8 29.2 44.3 29.2 41.2 31C38.2 29.2 35 29.2 32 31C29 29.2 25.8 29.2 22.8 31C19.7 29.2 16.2 29.2 13 31Z" fill="url(#umbrellaGrad)"/>
+          <path d="M32 11.5V14.5" stroke="#17325B" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M23 39.5L32 32.5L41 39.5V49.5C41 50.6 40.1 51.5 39 51.5H25C23.9 51.5 23 50.6 23 49.5V39.5Z" fill="#FFF7EB" stroke="#17325B" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M21 40.5L32 31.8L43 40.5" stroke="#D86429" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M32 47.4C32 47.4 27.6 44.5 27.6 41.8C27.6 40.4 28.7 39.4 30 39.4C30.9 39.4 31.6 39.9 32 40.6C32.4 39.9 33.1 39.4 34 39.4C35.3 39.4 36.4 40.4 36.4 41.8C36.4 44.5 32 47.4 32 47.4Z" fill="#D86429"/>
+          <defs>
+            <linearGradient id="logoBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#E7F2FD"/>
+              <stop offset="1" stop-color="#FFF2E4"/>
+            </linearGradient>
+            <linearGradient id="umbrellaGrad" x1="13" y1="14" x2="51" y2="31" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#3B9AE1"/>
+              <stop offset="1" stop-color="#1B4B91"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div>
+          <div class="brand-name"><span class="warm">Safe</span> Zone <span class="warm">การเงิน</span></div>
+          <div class="brand-sub">ออมเงิน • ภาษี • สุขภาพ</div>
+        </div>
+      </div>
+      <div class="year-tag">ปีภาษี 2569</div>
+    </header>
+
+    <!-- Hero & Quick Save -->
+    <section class="hero-card">
+      <div class="hero-kicker">แจกฟรีสำหรับคนทำงาน • เงินได้ 1 ม.ค. – 31 ธ.ค. 2569</div>
+      <h1>เช็กลิสต์ลดหย่อนภาษี 2569<br>ฉบับมนุษย์เงินเดือน (1 หน้าจบ)</h1>
+      <p class="hero-desc">
+        กดติ๊กเช็กสิทธิ์ที่มีแล้วได้เลยบนหน้านี้ หรือกดเซฟภาพเก็บไว้ดูตอนยื่นภาษีต้นปี 2570 ได้ฟรี ไม่ต้องกรอกข้อมูลครับ
+      </p>
+
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span id="progress-text">เช็กแล้ว 0 / 18 รายการ</span>
+          <button id="reset-checklist-btn" class="reset-btn" type="button">รีเซ็ต</button>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="save-actions">
+        <a id="btn-save-img" class="btn btn-primary" href="tax-checklist-2569.png" download="SafeZone_Tax_Checklist_2569.png" data-track="saves">
+          💾 เซฟรูปเช็กลิสต์ชัดๆ เก็บไว้ดู
+        </a>
+        <a id="btn-save-pdf" class="btn btn-secondary" href="SafeZone_Tax_Checklist_2569.pdf" target="_blank" rel="noopener" data-track="saves">
+          📄 เปิดไฟล์ PDF (A4)
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive 2569 Tax Checklist -->
+    <section class="checklist-section" aria-label="เช็กลิสต์ลดหย่อนภาษี 2569">
+      <!-- Category 1 -->
+      <article class="cat-card cat-1">
+        <div class="cat-head">
+          <h2 class="cat-title">1. พื้นฐาน &amp; ครอบครัว</h2>
+          <span class="cat-badge">ไม่ต้องจ่ายเพิ่ม</span>
+        </div>
+        <ul class="check-list">
+          <li class="check-item">
+            <label class="check-label" for="chk-1">
+              <input id="chk-1" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ลดหย่อนส่วนตัว</span><span class="check-amt">60,000 บ.</span></span>
+                <span class="check-note">ผู้มีเงินได้ทุกคนได้รับสิทธิ์นี้อัตโนมัติ</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-2">
+              <input id="chk-2" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">คู่สมรส (จดทะเบียน)</span><span class="check-amt">60,000 บ.</span></span>
+                <span class="check-note">เฉพาะกรณีคู่สมรสไม่มีเงินได้ในปี 2569</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-3">
+              <input id="chk-3" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ค่าลดหย่อนบุตร</span><span class="check-amt">30,000 บ./คน</span></span>
+                <span class="check-note">บุตรคนที่ 2 ขึ้นไป (เกิดตั้งแต่ปี 2561) ได้ 60,000 บ./คน</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-4">
+              <input id="chk-4" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ดูแลพ่อแม่ (อายุ 60 ปี+)</span><span class="check-amt">30,000 บ./คน</span></span>
+                <span class="check-note">รายได้พ่อแม่ ≤ 30,000 บ./ปี (รวมพ่อแม่คู่สมรสที่ไม่มีเงินได้สูงสุด 4 คน)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-5">
+              <input id="chk-5" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">เงินสมทบประกันสังคม</span><span class="check-amt">สูงสุด 10,500 บ.</span></span>
+                <span class="check-note">ตามที่จ่ายจริง (อัปเดตเพดานค่าจ้างใหม่ปี 2569 เช็กจากใบ 50 ทวิ)</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Category 2 -->
+      <article class="cat-card cat-2">
+        <div class="cat-head">
+          <h2 class="cat-title">2. ประกันชีวิต &amp; สุขภาพ</h2>
+          <span class="cat-badge">ออม + ปิดความเสี่ยง</span>
+        </div>
+        <ul class="check-list">
+          <li class="check-item">
+            <label class="check-label" for="chk-6">
+              <input id="chk-6" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ประกันชีวิต / สะสมทรัพย์</span><span class="check-amt">สูงสุด 100,000 บ.</span></span>
+                <span class="check-note">กรมธรรม์ความคุ้มครอง 10 ปีขึ้นไป (เช่น แบบ 15/25)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-7">
+              <input id="chk-7" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ประกันสุขภาพตนเอง</span><span class="check-amt">สูงสุด 25,000 บ.</span></span>
+                <span class="check-note">นับรวมกับประกันชีวิตทั่วไปแล้วต้องไม่เกิน 100,000 บ.</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-8">
+              <input id="chk-8" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ประกันสุขภาพพ่อแม่</span><span class="check-amt">สูงสุด 15,000 บ.</span></span>
+                <span class="check-note">พ่อแม่รายได้ไม่เกิน 30,000 บ./ปี (ไม่ต้องอายุ 60+ ก็ใช้สิทธิ์ได้)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-9">
+              <input id="chk-9" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ประกันชีวิตแบบบำนาญ</span><span class="check-amt">สูงสุด 200,000 บ.</span></span>
+                <span class="check-note">ไม่เกิน 15% ของเงินได้ (รวมกลุ่มเกษียณทั้งหมด ≤ 500,000 บ.)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-10">
+              <input id="chk-10" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ประกันชีวิตคู่สมรส</span><span class="check-amt">สูงสุด 10,000 บ.</span></span>
+                <span class="check-note">กรณีคู่สมรสไม่มีเงินได้ และมีความคุ้มครอง 10 ปีขึ้นไป</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Category 3 -->
+      <article class="cat-card cat-3">
+        <div class="cat-head">
+          <h2 class="cat-title">3. กองทุน &amp; เกษียณ</h2>
+          <span class="cat-badge">ลงทุนระยะยาว</span>
+        </div>
+        <ul class="check-list">
+          <li class="check-item">
+            <label class="check-label" for="chk-11">
+              <input id="chk-11" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">PVD / กบข. / กอช.</span><span class="check-amt">ตามจ่ายจริง</span></span>
+                <span class="check-note">กองทุนสำรองเลี้ยงชีพที่บริษัทหัก (รวมกลุ่มเกษียณ ≤ 500,000 บ.)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-12">
+              <input id="chk-12" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">กองทุนรวม RMF</span><span class="check-amt">สูงสุด 30%</span></span>
+                <span class="check-note">ถือครองถึงอายุ 55 ปี (รวม PVD + กบข. + บำนาญ ≤ 500,000 บ.)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-13">
+              <input id="chk-13" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">กองทุน Thai ESG</span><span class="check-amt">สูงสุด 300,000 บ.</span></span>
+                <span class="check-note">ไม่เกิน 30% ของเงินได้ • แยกวงเงินจากกลุ่ม 500,000 บ.</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-14">
+              <input id="chk-14" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">Thai ESGX (สิทธิ์เดิม)</span><span class="check-amt">สูงสุด 50,000 บ.</span></span>
+                <span class="check-note">เฉพาะผู้ที่สับเปลี่ยน LTF ในปี 2568 ทยอยใช้สิทธิ์ปี 2569</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Category 4 -->
+      <article class="cat-card cat-4">
+        <div class="cat-head">
+          <h2 class="cat-title">4. บ้าน มาตรการรัฐ &amp; บริจาค</h2>
+          <span class="cat-badge">เช็กใบเสร็จให้ครบ</span>
+        </div>
+        <ul class="check-list">
+          <li class="check-item">
+            <label class="check-label" for="chk-15">
+              <input id="chk-15" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ดอกเบี้ยกู้ซื้อ/สร้างบ้าน</span><span class="check-amt">สูงสุด 100,000 บ.</span></span>
+                <span class="check-note">ตามที่จ่ายจริง (กรณีกู้ร่วม หารสิทธิ์เท่ากันตามจำนวนผู้กู้)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-16">
+              <input id="chk-16" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">ติดตั้ง Solar Rooftop</span><span class="check-amt">สูงสุด 200,000 บ.</span></span>
+                <span class="check-note">ที่อยู่อาศัย เชื่อมต่อไฟฟ้าสำเร็จ + มี e-Tax (ตั้งแต่ 3 มี.ค. 69)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-17">
+              <input id="chk-17" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">บริจาคการศึกษา / รพ.รัฐ</span><span class="check-amt">ลดได้ 2 เท่า</span></span>
+                <span class="check-note">ผ่านระบบ e-Donation (ไม่เกิน 10% ของเงินได้สุทธิหลังหักลดหย่อน)</span>
+              </span>
+            </label>
+          </li>
+          <li class="check-item">
+            <label class="check-label" for="chk-18">
+              <input id="chk-18" class="check-box" type="checkbox">
+              <span class="check-content">
+                <span class="check-row"><span class="check-name">บริจาคทั่วไป / บริจาควัด</span><span class="check-amt">ตามจ่ายจริง</span></span>
+                <span class="check-note">ไม่เกิน 10% ของเงินได้สุทธิ (บริจาควัดปี 2569 ต้อง e-Donation เท่านั้น)</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 3 Crucial 2569 Highlights -->
+    <section class="tips-card" aria-label="จุดเปลี่ยนสำคัญปี 2569">
+      <h2>⚠️ 3 จุดเปลี่ยนสำคัญปี 2569 ที่คนทำงานมักพลาด</h2>
+      <ul class="tips-list">
+        <li><strong>1. กองทุน SSF หมดสิทธิ์แล้ว:</strong> ปี 2569 ไม่สามารถซื้อ SSF ลดหย่อนได้ ให้วางแผนใช้ RMF หรือ Thai ESG แทน</li>
+        <li><strong>2. ระวังซื้อเกินเพดานรวม:</strong> ประกันชีวิต + สุขภาพตนเอง รวมไม่เกิน 100,000 บ. | กลุ่มเกษียณ (PVD + RMF + บำนาญ) รวมไม่เกิน 500,000 บ.</li>
+        <li><strong>3. เช็กข้อมูลในระบบ D-MyTax:</strong> ข้อมูลประกัน กองทุน และ e-Donation ส่วนใหญ่ส่งเข้ากรมสรรพากรอัตโนมัติ (อย่าลืมแจ้งใช้สิทธิ์ลดหย่อนกับบริษัทประกันด้วยครับ)</li>
+      </ul>
+    </section>
+
+    <!-- High-Res Checklist Image Preview (Easy Long-Press Save on iOS/Android) -->
+    <section class="preview-card" aria-label="ภาพเช็กลิสต์ฉบับ 1 หน้าจบ">
+      <div class="preview-caption">🖼️ ภาพเช็กลิสต์ 1 หน้าจบ (แตะที่ภาพหรือกดค้างเพื่อเซฟลงอัลบั้มได้เลยครับ)</div>
+      <a class="preview-img-link" href="tax-checklist-2569.png" target="_blank" rel="noopener" data-track="saves">
+        <img class="preview-img" src="tax-checklist-2569.png" alt="เช็กลิสต์ลดหย่อนภาษี ปี 2569 ฉบับมนุษย์เงินเดือน โดยเพจ Safe Zone การเงิน" loading="lazy">
+      </a>
+      <div class="preview-tip">💡 แตะภาพเพื่อเปิดดูแบบเต็มจอคมชัดระดับ A4</div>
+    </section>
+
+    <!-- Section 2 (Middle): Follow Facebook Page -->
+    <section class="follow-card" aria-label="ติดตามเพจ Safe Zone การเงิน">
+      <h2>ชอบสรุปเข้าใจง่ายแบบนี้ กดติดตามเพจไว้ได้นะครับ</h2>
+      <p>
+        เพจ <strong>Safe Zone การเงิน</strong> สรุปเรื่องเงิน ภาษี และชีวิตคนทำงานให้อ่านจบไวใน 1 นาทีแบบไม่ศัพท์ยากครับ
+      </p>
+      <div class="pillars">
+        <span class="pillar-chip">☀️ ข่าวการเงิน-ภาษี 1 นาที</span>
+        <span class="pillar-chip">☕ จิตวิทยาการเงิน</span>
+        <span class="pillar-chip">✅ เช็กลิสต์ &amp; เทียบ 2 ทางเลือก</span>
+      </div>
+      <a
+        id="btn-follow-fb"
+        class="btn btn-fb"
+        href="https://www.facebook.com/1478425448687677"
+        target="_blank"
+        rel="noopener"
+        data-track="fb_follow"
+      >
+        👍 กดติดตามเพจ Facebook "Safe Zone การเงิน"
+      </a>
+    </section>
+
+    <!-- Section 3 (Bottom): Messenger Consultation + OIC Compliance -->
+    <section class="consult-card" aria-label="ปรึกษาแผนประกันผ่าน Facebook Messenger">
+      <div class="consult-head">
+        <h2>อยากเช็กแผนประกันหรือตารางเบี้ยตามงบ?</h2>
+        <span class="agent-role">ตัวแทนประกันชีวิต AIA</span>
+      </div>
+      <p class="consult-desc">
+        หากเช็กสิทธิ์ภาษีแล้วเห็นว่ายังมีวงเงินเหลือ หรืออยากวางแผนดูแลความเสี่ยงไว้ให้สบายใจ ทักมาคุยสบายๆ ทางแชทเพจได้ตลอดครับ ถามข้อมูลก่อนได้ ไม่ซื้อไม่เป็นไรเลย
+      </p>
+      <ul class="plan-list">
+        <li><strong>AIA PA (ประกันอุบัติเหตุ):</strong> ดูแลอุบัติเหตุใกล้ตัวและสายเดินทาง เบี้ยเบาเริ่มต้นหลักร้อย–พันต้นๆ ต่อปีตามแผนและเงื่อนไข สะดวกไม่ต้องสำรองจ่ายตามเงื่อนไขโรงพยาบาลคู่สัญญา</li>
+        <li><strong>AIA Health Happy (ประกันสุขภาพเหมาจ่าย):</strong> ช่วยเติมเต็มส่วนต่างสวัสดิการบริษัท ปกป้องเงินเก็บจากค่ารักษาพยาบาล</li>
+        <li><strong>ประกันสะสมทรัพย์ 15/25 (AIA):</strong> สร้างวินัยออมเงินก้อนระยะยาว คุ้มครองชีวิต พร้อมสิทธิ์ลดหย่อนภาษีตามเกณฑ์กรมสรรพากร</li>
+      </ul>
+      <a
+        id="btn-messenger-chat"
+        class="btn btn-messenger"
+        href="https://m.me/1478425448687677"
+        target="_blank"
+        rel="noopener"
+        data-track="fb_chat"
+      >
+        💬 ทักแชทปรึกษาฟรีทาง Facebook Messenger
+      </a>
+      <div class="oic-box">
+        *หมายเหตุ: ข้อมูลเช็กลิสต์ภาษีจัดทำเพื่อความรู้ด้านการวางแผนการเงินส่วนบุคคลเท่านั้น ไม่ใช่คำแนะนำการลงทุน | เงื่อนไขการลดหย่อนภาษีเป็นไปตามหลักเกณฑ์และประกาศล่าสุดของกรมสรรพากร | ผู้ขอเอาประกันภัยควรทำความเข้าใจรายละเอียดความคุ้มครองและเงื่อนไขก่อนตัดสินใจทำประกันภัยทุกครั้ง
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-warm">ขอบคุณที่แวะเข้ามาอ่านนะครับ ขอให้เดินทางปลอดภัยและมีวันที่สบายใจครับ ☂️</div>
+      <div id="footer-secret-stats">© 2569 Safe Zone การเงิน • ออมเงิน • ภาษี • สุขภาพ</div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
