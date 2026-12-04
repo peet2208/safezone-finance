@@ -19,13 +19,9 @@
     if (isOwnerStats) return;
     const url = `${COUNTER_BASE}/hit/${COUNTER_NAMESPACE}/${metricKey}`;
     try {
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(url);
-      } else {
-        fetch(url, { mode: "cors", keepalive: true }).catch(() => {});
-      }
+      fetch(url, { mode: "cors", method: "GET", keepalive: true, cache: "no-store" }).catch(() => {});
     } catch (_) {
-      fetch(url, { mode: "cors" }).catch(() => {});
+      fetch(url, { mode: "cors", cache: "no-store" }).catch(() => {});
     }
   }
 
